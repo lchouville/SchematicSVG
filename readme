@@ -1,0 +1,4 @@
+# Schematic SVG
+A lightweight, zero-dependency 2D SVG vehicle editor built with vanilla JavaScript. Designed specifically for creating flat (top-down or side-view) military vehicles, and built to be easily integrated as a module or via API into any web project or game engine.
+
+
