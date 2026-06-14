@@ -1,0 +1,43 @@
+{
+    "id": "renault-ft",
+    "name": "Renault FT",
+    "type": "hull",
+    "country": "france",
+    "year": 1917,
+    "size": [4.10, 2.14, 1.74],
+    "default-color": "#000000",
+    "geometry": [
+        {
+            "type":"polygon",
+            "name":"RM-Hull-1",
+            "points":[
+                [0.0,0.0,0.0],
+                [0.0,1.0,0.0],
+                [1.0,1.0,0.0],
+                [1.0,0.0,0.0]
+            ]
+        },
+        {
+            "type":"polygon",
+            "name":"RM-Hull-2",
+            "points":[
+                [0.0,0.0,1.0],
+                [0.0,1.0,1.0],
+                [1.0,1.0,1.0],
+                [1.0,0.0,1.0]
+            ]
+        }
+    ],
+    "components": [
+        {
+            "name": "turret",
+            "component": "turret-ft1",
+            "position": [0.5, 0.5, 1]
+        },
+        {
+            "name": "tracks",
+            "component": "tracks-ft",
+            "position": [0.5, 0.1, 0]
+        }
+    ]
+}
